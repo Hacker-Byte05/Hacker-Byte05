@@ -1,8 +1,6 @@
-
-
 ## 💫 About Me
 
-Hi, I'm Manas Pathak, a **Computer Science student** interested in web and software development.
+Hi, I'm **Manas Pathak**, a **Computer Science student** interested in web and software development.
 
 💻 I enjoy building practical projects with **Python, Django, HTML, CSS and Bootstrap**.
 
@@ -14,8 +12,8 @@ Hi, I'm Manas Pathak, a **Computer Science student** interested in web and softw
 
 ## 🌐 Socials
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/[YOUR_INSTAGRAM](https://www.instagram.com/uttkarshz.2/))
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/(https://www.linkedin.com/in/manas-pathak-767ab4380/))
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/uttkarshz.2/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/manas-pathak-767ab4380/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manaspathak1977@gmail.com)
 
 ## 💻 Tech Stack
@@ -29,8 +27,8 @@ Hi, I'm Manas Pathak, a **Computer Science student** interested in web and softw
 
 ## 📊 GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark)
+![Stats](https://github-readme-stats.vercel.app/api?username=Hacker-Byte05&show_icons=true&theme=dark)
 
-![Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=dark)
+![Streak](https://streak-stats.demolab.com?user=Hacker-Byte05&theme=dark)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ManasPathak&layout=compact&theme=dark)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hacker-Byte05&layout=compact&theme=dark)me=dark)
